@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WebPortfolio")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f5658777ad512cdbc2ffb48c3e29dc2f2033af9b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+737c61ae015e15397865f43983056593441f1e6f")]
 [assembly: System.Reflection.AssemblyProductAttribute("WebPortfolio")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WebPortfolio")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
