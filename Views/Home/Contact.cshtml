@@ -1,0 +1,21 @@
+@{
+    ViewData["Title"] = "Contact";
+}
+
+<h2>@ViewData["Title"]</h2>
+
+<form method="post" action="/Home/Contact">
+    <div>
+        <label for="Name">Name:</label>
+        <input type="text" id="Name" name="Name" />
+    </div>
+    <div>
+        <label for="Email">Email:</label>
+        <input type="email" id="Email" name="Email" />
+    </div>
+    <div>
+        <label for="Message">Message:</label>
+        <textarea id="Message" name="Message"></textarea>
+    </div>
+    <button type="submit">Send</button>
+</form>

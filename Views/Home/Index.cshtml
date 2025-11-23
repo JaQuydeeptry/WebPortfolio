@@ -1,0 +1,21 @@
+@{
+    var about = ViewData["About"] as WebPortfolio.Models.About;
+    var skills = ViewData["Skills"] as List<WebPortfolio.Models.Skill>;
+}
+
+<h1>@about.FullName</h1>
+<h3>@about.Title</h3>
+<p>@about.Summary</p>
+
+<img src="@about.AvatarPath" alt="Avatar" width="150" />
+
+<h2>Kỹ năng</h2>
+<ul>
+    @foreach (var skill in skills)
+    {
+        <li>@skill.Name - @skill.Proficiency%</li>
+    }
+</ul>
+
+<a href="/Home/About">Giới thiệu</a> |
+<a href="/Home/Skills">Kỹ năng</a>

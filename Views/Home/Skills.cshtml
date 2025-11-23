@@ -1,0 +1,22 @@
+@{
+    ViewData["Title"] = "My Skills";
+    var skills = ViewData["Skills"] as List<WebPortfolio.Controllers.Skill>;
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<ul>
+    @if (skills != null)
+    {
+        foreach (var skill in skills)
+        {
+            <li>
+                <b>@skill.Name</b> - @skill.Category (@skill.Proficiency%)
+            </li>
+        }
+    }
+    else
+    {
+        <li>No skills found.</li>
+    }
+</ul>

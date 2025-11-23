@@ -1,0 +1,31 @@
+﻿@{
+    var about = (WebPortfolio.Models.About)ViewData["About"];
+    var skills = (List<WebPortfolio.Models.Skill>)ViewData["Skills"];
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>@about.FullName - Portfolio</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <section id="about">
+        <img src="@about.AvatarPath" width="150">
+        <h1>@about.FullName</h1>
+        <h3>@about.Title</h3>
+        <p>@about.Summary</p>
+        <a href="@about.CvPath" target="_blank">Download CV</a>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <ul>
+            @foreach (var s in skills)
+            {
+                <li>@s.Name - @s.Proficiency%</li>
+            }
+        </ul>
+    </section>
+</body>
+</html>
